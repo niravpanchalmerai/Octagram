@@ -1,0 +1,68 @@
+{
+  "mapping_id": "synthetic-v1",
+  "logical_channels": {
+    "arms": {
+      "left": [
+        "left_arm_0",
+        "left_arm_1",
+        "left_arm_2",
+        "left_arm_3",
+        "left_arm_4",
+        "left_arm_5",
+        "left_arm_6"
+      ],
+      "right": [
+        "right_arm_0",
+        "right_arm_1",
+        "right_arm_2",
+        "right_arm_3",
+        "right_arm_4",
+        "right_arm_5",
+        "right_arm_6"
+      ]
+    },
+    "hands": {
+      "left": [
+        "left_hand_0",
+        "left_hand_1",
+        "left_hand_2",
+        "left_hand_3",
+        "left_hand_4",
+        "left_hand_5"
+      ],
+      "right": [
+        "right_hand_0",
+        "right_hand_1",
+        "right_hand_2",
+        "right_hand_3",
+        "right_hand_4",
+        "right_hand_5"
+      ]
+    }
+  },
+  "relative_arm_names": [
+    "left_arm_0",
+    "left_arm_1",
+    "left_arm_2",
+    "left_arm_3",
+    "left_arm_4",
+    "left_arm_5",
+    "left_arm_6",
+    "right_arm_0",
+    "right_arm_1",
+    "right_arm_2",
+    "right_arm_3",
+    "right_arm_4",
+    "right_arm_5",
+    "right_arm_6"
+  ],
+  "views": [
+    "head",
+    "wrist"
+  ],
+  "hz": 30,
+  "horizon": 30,
+  "max_skew_us": 16667,
+  "max_age_us": 50000,
+  "tick_tolerance_us": 1000
+}

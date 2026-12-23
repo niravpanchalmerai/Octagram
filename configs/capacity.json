@@ -1,0 +1,11 @@
+{
+  "scenario": "Illustrative only. Replace rates, device counts and budgets with measured values.",
+  "gpus": 8, "data_replicas": 8, "microbatch": 2, "accumulation": 8,
+  "updates": 5000, "aggregate_samples_s": 32, "overhead_fraction": 0.20,
+  "eligible_real_anchors": 1200000, "real_fraction": 0.70,
+  "camera_count": 3, "mbps_per_camera": 8, "recorded_hours": 1000,
+  "storage_multiplier": 3, "usable_fraction": 0.80, "episode_s": 45,
+  "reset_s": 75, "target_episodes": 1000, "stations": 1,
+  "params_billion": 2.5, "state_bytes_per_param": 16,
+  "lm_tokens": 1000000000, "aggregate_lm_tokens_s": 50000
+}

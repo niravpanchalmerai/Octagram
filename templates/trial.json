@@ -1,0 +1,7 @@
+{
+  "scenario":null, "group":null, "stratum":null, "policy":null,
+  "goal":null, "intervention":null, "timeout":null, "duration_s":null,
+  "first_failure":null, "recovery_attempted":null, "recovered":null,
+  "robot_id":null, "reset_seed":null, "run_id":null, "observer":null,
+  "video_uri":null, "event_log_uri":null, "operator_note":null
+}

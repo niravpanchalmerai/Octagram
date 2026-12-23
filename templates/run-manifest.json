@@ -1,0 +1,15 @@
+{
+ "run_id":null, "owner":null, "hypothesis":null, "control_run":null, "change":null,
+ "git_commit":null, "reference_commit":null, "image_digest":null, "driver":null,
+ "torch_version":null, "cuda_runtime":null, "dependency_lock_hash":null,
+ "device_topology":null, "world_size":null, "replicas":null, "precision":null,
+ "microbatch":null, "accumulation":null, "global_batch":null,
+ "seed":null, "dataset_hash":null, "split_hash":null, "source_weights":null,
+ "robot_id":null, "firmware":null, "mapping_hash":null, "camera_calibration_hash":null,
+ "clock_validation":null, "normalization_hash":null, "action_representation":null,
+ "codebook_hash":null, "processor_revision":null, "model_revisions":null,
+ "experiment_config_hash":null, "starting_weights":null, "latest_saved_state":null,
+ "resume_test":null, "peak_memory_per_rank":null, "aggregate_examples_s":null,
+ "gpu_hours":null, "validation_results":null, "failure_report":null,
+ "interventions":null, "rollback_bundle":null, "next_decision":null
+}
