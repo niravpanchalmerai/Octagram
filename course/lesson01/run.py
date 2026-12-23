@@ -89,6 +89,8 @@ def train(net, loss_fn, obs, act, steps, dev, val):
         if i % every == 0:
             with torch.no_grad():
                 v = loss_fn(net, *val).item()
+            if not math.isfinite(v):
+                raise SystemExit(f"    step {i}: validation loss is {v}. Run lesson01/test_flow.py to find the function at fault.")
             if v < best:
                 best, best_step, weights = v, i, copy.deepcopy(net.state_dict())
             if i % (every * 4) == 0 or i == every:

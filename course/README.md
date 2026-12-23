@@ -3,7 +3,7 @@
 You write each piece, a test proves it works, and an experiment shows why it exists. A lesson is done when **you wrote
 the code and can explain every line**.
 
-**Start here:** `cd course && uv run python robot.py`, then [lesson01/README.md](lesson01/README.md).
+**You are here:** lesson 2, [lesson02/README.md](lesson02/README.md). Lesson 1 is in [lesson01/README.md](lesson01/README.md).
 
 ## The model on one page
 
@@ -51,8 +51,8 @@ the code and can explain every line**.
 | # | You build | Done when | open-pi's version |
 |---|---|---|---|
 | 0 | `robot.py`: Maven as 16 numbers | written; read it and run it | none (theirs is 7-D, one arm) |
-| **1** | **Flow matching on Maven's two arms** | **your four functions pass, and you can answer the questions** | stage 1 toy |
-| 2 | A transformer action head: attention, masks, time input | it beats lesson 1's MLP; a mask-leak test passes | stage 1 policy |
+| 1 | Flow matching on Maven's two arms | your four functions pass, and you can answer the questions | stage 1 toy |
+| **2** | **A transformer action head: attention, masks, time input** | **it beats lesson 1's MLP; a mask-leak test passes** | stage 1 policy |
 | 3 | A MuJoCo scene: physics, head and wrist cameras, linked fingers, a scripted expert | the expert solves at least 90% of layouts | SimplerEnv |
 | 4 | Data: recording, alignment, chunks, statistics, splits, loader | replaying recorded actions repeats the success | stage 0 |
 | 5 | A tiny policy (about 40M parameters) from pixels to actions | beats "always the average action" and solves a simple task in simulation | stage 1 policy |

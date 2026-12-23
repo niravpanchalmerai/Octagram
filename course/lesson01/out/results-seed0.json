@@ -1,0 +1,57 @@
+{
+  "solution": false,
+  "steps": 8000,
+  "demos": 20000,
+  "seed": 0,
+  "results": {
+    "demonstrations": {
+      "one_hand_arrives": 1.0,
+      "left": 0.518,
+      "right": 0.482,
+      "both_arrive": 0.0,
+      "closest_hand_cm": 0.14689686268228616
+    },
+    "regression": {
+      "one_hand_arrives": 0.0,
+      "left": 0.0,
+      "right": 0.0,
+      "both_arrive": 0.0,
+      "closest_hand_cm": 10.901131366335834
+    },
+    "flow, 1 steps": {
+      "one_hand_arrives": 0.0,
+      "left": 0.0,
+      "right": 0.0,
+      "both_arrive": 0.0,
+      "closest_hand_cm": 10.370525631214282
+    },
+    "flow, 2 steps": {
+      "one_hand_arrives": 0.298,
+      "left": 0.072,
+      "right": 0.226,
+      "both_arrive": 0.0,
+      "closest_hand_cm": 4.342705719381273
+    },
+    "flow, 5 steps": {
+      "one_hand_arrives": 0.918,
+      "left": 0.414,
+      "right": 0.504,
+      "both_arrive": 0.0,
+      "closest_hand_cm": 0.8710516081165128
+    },
+    "flow, 10 steps": {
+      "one_hand_arrives": 0.988,
+      "left": 0.462,
+      "right": 0.526,
+      "both_arrive": 0.0,
+      "closest_hand_cm": 0.9163460180249355
+    },
+    "flow, 50 steps": {
+      "one_hand_arrives": 1.0,
+      "left": 0.474,
+      "right": 0.526,
+      "both_arrive": 0.0,
+      "closest_hand_cm": 0.9560933031322633
+    }
+  }
+}
